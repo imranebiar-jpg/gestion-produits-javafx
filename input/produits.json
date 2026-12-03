@@ -1,0 +1,26 @@
+[
+  {
+    "nom": "Clavier mécanique",
+    "categorie": "Informatique",
+    "prix": 450.0,
+    "quantite": 15
+  },
+  {
+    "nom": "Souris sans fil",
+    "categorie": "Informatique",
+    "prix": 180.0,
+    "quantite": 30
+  },
+  {
+    "nom": "Écran 24 pouces",
+    "categorie": "Écrans",
+    "prix": 1600.0,
+    "quantite": 8
+  },
+  {
+    "nom": "Chaise de bureau",
+    "categorie": "Mobilier",
+    "prix": 1200.0,
+    "quantite": 5
+  }
+]
